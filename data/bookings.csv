@@ -1,0 +1,47 @@
+booking_id,member_name,company,member_email,current_plan,resource,resource_type,hour_starting,member_notes
+1,Bright Asare,Volta Labs,bright@voltalabs.com,STUDIO,Room B,ROOM,2025-02-03 09:00,
+2,Bright Asare,Volta Labs,bright@voltalabs.com,STUDIO,Room B,ROOM,2025-02-03 13:00,
+3,Kojo Anane,Freelance,kojo.anane@example.com,FLEX,Desk 1,DESK,2025-02-04 13:00,Brings a dog on Fridays (approved)
+4,Bright Asare,Volta Labs,bright@voltalabs.com,STUDIO,Room B,ROOM,2025-02-04 14:00,
+5,Linda Owusu,Owusu & Co,linda@owusuco.com,RESIDENT,Room B,ROOM,2025-02-04 15:00,"Invoice to the company, attention accounts"
+6,Linda Owusu,Owusu & Co,linda@owusuco.com,RESIDENT,Desk 1,DESK,2025-02-05 12:00,"Invoice to the company, attention accounts"
+7,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Room A,ROOM,2025-02-05 16:00,Prefers the window desk
+8,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Desk 1,DESK,2025-02-06 14:00,Prefers the window desk
+9,Kojo Anane,Freelance,kojo.anane@example.com,FLEX,Desk 1,DESK,2025-02-06 15:00,Brings a dog on Fridays (approved)
+10,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Room A,ROOM,2025-02-07 11:00,Prefers the window desk
+11,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Desk 1,DESK,2025-02-07 16:00,Prefers the window desk
+12,Kojo Anane,Freelance,kojo.anane@example.com,FLEX,Desk 3,DESK,2025-02-10 10:00,Brings a dog on Fridays (approved)
+13,Linda Owusu,Owusu & Co,linda@owusuco.com,RESIDENT,Room A,ROOM,2025-02-10 12:00,"Invoice to the company, attention accounts"
+14,Nii Armah,Armah Digital,nii@armahdigital.com,RESIDENT,Desk 3,DESK,2025-02-10 13:00,Needs a quiet room for client calls
+15,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Desk 1,DESK,2025-02-10 14:00,Prefers the window desk
+16,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Room B,ROOM,2025-02-10 15:00,Prefers the window desk
+17,Zainab Musah,Sahel Foods,zainab@sahelfoods.com,FLEX,Desk 1,DESK,2025-02-10 16:00,
+18,Zainab Musah,Sahel Foods,zainab@sahelfoods.com,FLEX,Desk 2,DESK,2025-02-11 09:00,
+19,Zainab Musah,Sahel Foods,zainab@sahelfoods.com,FLEX,Room B,ROOM,2025-02-11 12:00,
+20,Linda Owusu,Owusu & Co,linda@owusuco.com,RESIDENT,Room A,ROOM,2025-02-11 14:00,"Invoice to the company, attention accounts"
+21,Zainab Musah,Sahel Foods,zainab@sahelfoods.com,FLEX,Desk 1,DESK,2025-02-11 16:00,
+22,Zainab Musah,Sahel Foods,zainab@sahelfoods.com,FLEX,Desk 1,DESK,2025-02-12 14:00,
+23,Nii Armah,Armah Digital,nii@armahdigital.com,RESIDENT,Desk 1,DESK,2025-02-12 15:00,Needs a quiet room for client calls
+24,Linda Owusu,Owusu & Co,linda@owusuco.com,RESIDENT,Room B,ROOM,2025-02-13 11:00,"Invoice to the company, attention accounts"
+25,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Room B,ROOM,2025-02-14 09:00,Prefers the window desk
+26,Nii Armah,Armah Digital,nii@armahdigital.com,RESIDENT,Desk 1,DESK,2025-02-14 12:00,Needs a quiet room for client calls
+27,Kojo Anane,Freelance,kojo.anane@example.com,FLEX,Room B,ROOM,2025-02-14 13:00,Brings a dog on Fridays (approved)
+28,Bright Asare,Volta Labs,bright@voltalabs.com,STUDIO,Desk 2,DESK,2025-02-17 14:00,
+29,Kojo Anane,Freelance,kojo.anane@example.com,FLEX,Room B,ROOM,2025-02-19 11:00,Brings a dog on Fridays (approved)
+30,Zainab Musah,Sahel Foods,zainab@sahelfoods.com,FLEX,Desk 3,DESK,2025-02-19 15:00,
+31,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Desk 2,DESK,2025-02-20 11:00,Prefers the window desk
+32,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Desk 3,DESK,2025-02-20 12:00,Prefers the window desk
+33,Nii Armah,Armah Digital,nii@armahdigital.com,RESIDENT,Room B,ROOM,2025-02-20 14:00,Needs a quiet room for client calls
+34,Nii Armah,Armah Digital,nii@armahdigital.com,RESIDENT,Desk 3,DESK,2025-02-21 11:00,Needs a quiet room for client calls
+35,Nii Armah,Armah Digital,nii@armahdigital.com,RESIDENT,Room B,ROOM,2025-02-21 13:00,Needs a quiet room for client calls
+36,Nii Armah,Armah Digital,nii@armahdigital.com,RESIDENT,Desk 2,DESK,2025-02-21 16:00,Needs a quiet room for client calls
+37,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Desk 2,DESK,2025-02-24 09:00,Prefers the window desk
+38,Nii Armah,Armah Digital,nii@armahdigital.com,RESIDENT,Desk 2,DESK,2025-02-24 15:00,Needs a quiet room for client calls
+39,Linda Owusu,Owusu & Co,linda@owusuco.com,RESIDENT,Room A,ROOM,2025-02-26 13:00,"Invoice to the company, attention accounts"
+40,Bright Asare,Volta Labs,bright@voltalabs.com,STUDIO,Room B,ROOM,2025-02-26 16:00,
+41,Bright Asare,Volta Labs,bright@voltalabs.com,STUDIO,Desk 3,DESK,2025-02-27 11:00,
+42,Naa Dedei,Freelance,naa.dedei@example.com,FLEX,Desk 1,DESK,2025-02-27 15:00,Prefers the window desk
+43,Tunde Bello,Bello Logistics,tunde@bellologistics.com,RESIDENT,Room B,ROOM,2025-02-05 10:00,"Team of four, books Room B weekly"
+44,Nii Armah,Armah Digital,nii@armahdigital.com,RESIDENT,Room A,ROOM,2025-02-20 11:00,Needs a quiet room for client calls
+45,Zainab Musah,Sahel Foods,zainab@sahelfoods.com,FLEX,Room A,ROOM,2025-02-20 11:00,
+46,Linda Owusu,,LINDA@owusuco.com,RESIDENT,Desk 2,DESK,2025-02-26 09:00,

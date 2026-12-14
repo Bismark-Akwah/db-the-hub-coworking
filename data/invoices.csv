@@ -1,0 +1,17 @@
+invoice_no,member_email,month,amount_ghs,status
+INV-001,nii@armahdigital.com,2025-01,900,PAID
+INV-002,nii@armahdigital.com,2025-02,900,ISSUED
+INV-003,zainab@sahelfoods.com,2025-01,900,PAID
+INV-004,zainab@sahelfoods.com,2025-02,300,ISSUED
+INV-005,kojo.anane@example.com,2025-01,300,PAID
+INV-006,kojo.anane@example.com,2025-02,300,ISSUED
+INV-007,linda@owusuco.com,2025-01,900,PAID
+INV-008,linda@owusuco.com,2025-02,900,ISSUED
+INV-009,bright@voltalabs.com,2025-01,2000,PAID
+INV-010,bright@voltalabs.com,2025-02,2000,ISSUED
+INV-011,naa.dedei@example.com,2025-01,300,PAID
+INV-012,naa.dedei@example.com,2025-02,300,ISSUED
+INV-013,tunde@bellologistics.com,2025-01,900,PAID
+INV-014,tunde@bellologistics.com,2025-02,900,ISSUED
+INV-015,efua@greenghana.org,2025-01,2000,PAID
+INV-016,efua@greenghana.org,2025-02,2000,ISSUED

@@ -1,0 +1,4 @@
+plan,monthly_fee_ghs,included_room_hours,extra_room_hour_ghs
+FLEX,300,4,60
+RESIDENT,900,10,50
+STUDIO,2000,30,40

@@ -1,3 +1,5 @@
+# Maven build output
+target/
 *.db
 *.sqlite
 .idea/

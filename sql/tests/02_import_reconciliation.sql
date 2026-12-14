@@ -158,7 +158,8 @@ SELECT pg_temp.section('--- Audit trail ---');
 
 SELECT pg_temp.expect_true('R22 every loaded booking has an INSERT audit event by Data Migration (system)',
     NOT EXISTS (SELECT 1 FROM booking b
-                WHERE NOT EXISTS (SELECT 1 FROM audit_event a JOIN staff s USING (staff_id)
+                WHERE b.legacy_booking_id IS NOT NULL   -- loaded ones; staff create new ones later
+                  AND NOT EXISTS (SELECT 1 FROM audit_event a JOIN staff s USING (staff_id)
                                   WHERE a.table_name = 'booking' AND a.action = 'INSERT'
                                     AND a.record_key = b.booking_id::text
                                     AND s.full_name = 'Data Migration (system)')));

@@ -19,57 +19,10 @@
 SET client_min_messages = notice;
 SET search_path = hub, public;
 
+-- Helpers: expect_error, expect_ok, expect_true, section
+\ir test_helpers.sql
+
 BEGIN;
-
--- Test helpers (temporary: they vanish with the session) ----------------------
-
--- Run a statement that MUST be refused with the given SQLSTATE.
-CREATE FUNCTION pg_temp.expect_error(p_label text, p_state text, p_sql text) RETURNS void
-LANGUAGE plpgsql AS $$
-BEGIN
-    BEGIN
-        EXECUTE p_sql;
-    EXCEPTION WHEN OTHERS THEN
-        IF SQLSTATE = p_state THEN
-            RAISE NOTICE 'PASS  %  [refused % : %]', p_label, SQLSTATE, SQLERRM;
-            RETURN;
-        END IF;
-        RAISE EXCEPTION 'FAIL  %: expected SQLSTATE % but got % (%)', p_label, p_state, SQLSTATE, SQLERRM;
-    END;
-    RAISE EXCEPTION 'FAIL  %: statement was ACCEPTED but should have been refused', p_label;
-END;
-$$;
-
--- Run a statement that MUST succeed.
-CREATE FUNCTION pg_temp.expect_ok(p_label text, p_sql text) RETURNS void
-LANGUAGE plpgsql AS $$
-BEGIN
-    EXECUTE p_sql;
-    RAISE NOTICE 'PASS  %  [accepted]', p_label;
-EXCEPTION WHEN OTHERS THEN
-    RAISE EXCEPTION 'FAIL  %: should be accepted but got % (%)', p_label, SQLSTATE, SQLERRM;
-END;
-$$;
-
--- Check a condition.
-CREATE FUNCTION pg_temp.expect_true(p_label text, p_condition boolean) RETURNS void
-LANGUAGE plpgsql AS $$
-BEGIN
-    IF p_condition IS NOT TRUE THEN
-        RAISE EXCEPTION 'FAIL  %', p_label;
-    END IF;
-    RAISE NOTICE 'PASS  %', p_label;
-END;
-$$;
-
--- Print a section heading in the same stream as the PASS lines.
-CREATE FUNCTION pg_temp.section(p_title text) RETURNS void
-LANGUAGE plpgsql AS $$
-BEGIN
-    RAISE NOTICE '%', '';
-    RAISE NOTICE '%', p_title;
-END;
-$$;
 
 -- Fixtures --------------------------------------------------------------------
 -- Dates: 2025-03-03 is a Monday, 2025-03-08 is a Saturday.
@@ -358,8 +311,9 @@ SELECT pg_temp.expect_true('T41 every booking change was audited with the acting
     (SELECT count(*) FROM audit_event a
      WHERE a.table_name = 'booking'
        AND a.staff_id = (SELECT staff_id FROM staff WHERE email = 'test.staff@hub.test'))
-    = (SELECT count(*) FROM booking)      -- one INSERT event per booking ...
-      + 1);                              -- ... plus the cancellation UPDATE (T06a)
+    = (SELECT count(*) FROM booking b JOIN member m USING (member_id)
+       WHERE m.email IN ('tess@hub.test', 'theo@hub.test'))   -- one INSERT event per test booking ...
+      + 1);                                                   -- ... plus the cancellation UPDATE (T06a)
 
 SELECT pg_temp.expect_true('T42 the cancellation event holds the before and after status',
     EXISTS (SELECT 1 FROM audit_event
